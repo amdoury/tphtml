@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    padding: 20px;
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+.about {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* PROJECTS */
+.projects {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.project {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* 📱 TABLETTE → 2 colonnes */
+@media (max-width: 1024px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 📱 MOBILE → 1 colonne */
+@media (max-width: 600px) {
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+     </style>
+</head>
+<body>
+
+<header>
+    <h1>Mon Portfolio</h1>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Construire mon parcours avec passion</h2>
+        <p>Je suis une étudiante passionnée par le numérique.</p>
+        <button>Voir mes projets</button>
+    </div>
+    <div class="hero-img">
+        <img src="profil.jpg" alt="profil">
+    </div>
+</section>
+
+<section class="about">
+    <div class="card">Mon parcours</div>
+    <div class="card">Mes objectifs</div>
+    <div class="card">Mes qualités</div>
+    <div class="card">Ce que je recherche</div>
+</section>
+
+<section class="projects">
+    <div class="project">Projet 1</div>
+    <div class="project">Projet 2</div>
+    <div class="project">Projet 3</div>
+    <div class="project">Projet 4</div>
+    <div class="project">Projet 5</div>
+    <div class="project">Projet 6</div>
+</section>
+
+<footer>
+    <p>Contact</p>
+</footer>
+
+</body>
+</html>
